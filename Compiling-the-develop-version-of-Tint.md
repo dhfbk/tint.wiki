@@ -12,7 +12,7 @@ cd ..
 git clone https://github.com/dhfbk/tint
 cd tint
 git checkout develop
-mvn clean package -Pbigjar
+mvn clean package -Pcomplete
 ```
 
 You'll find the file `tint-runner-[version]-bin.tar.gz` in the `tint-runner/target` folder.
